@@ -121,4 +121,4 @@ At work I built a private version of this: meeting notes turned into CRM activit
 
 ---
 
-Built by [Rodrigo Reis](https://github.com/rodrigoreisbr-tech). MIT license.
+Built by [Rodrigo Reis](https://github.com/rodrigoreisbr-tech). MIT license. · More projects and case studies at [godatablue.com](https://www.godatablue.com/en/projects/)
