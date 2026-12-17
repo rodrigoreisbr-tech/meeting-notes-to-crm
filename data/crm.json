@@ -1,0 +1,539 @@
+{
+ "accounts": {
+  "A01": {
+   "id": "A01",
+   "name": "Northwind Foods",
+   "domain": "northwindfoods.com",
+   "industry": "Food distribution",
+   "city": "Calgary"
+  },
+  "A02": {
+   "id": "A02",
+   "name": "Northwind Freight",
+   "domain": "northwindfreight.ca",
+   "industry": "Logistics",
+   "city": "Edmonton"
+  },
+  "A03": {
+   "id": "A03",
+   "name": "Harbor Point Hotels",
+   "domain": "harborpointhotels.com",
+   "industry": "Hospitality",
+   "city": "Vancouver"
+  },
+  "A04": {
+   "id": "A04",
+   "name": "Harbor Point Marina",
+   "domain": "hpmarina.ca",
+   "industry": "Recreation",
+   "city": "Victoria"
+  },
+  "A05": {
+   "id": "A05",
+   "name": "Granite Ridge Construction",
+   "domain": "graniteridge.build",
+   "industry": "Construction",
+   "city": "Kelowna"
+  },
+  "A06": {
+   "id": "A06",
+   "name": "Maple Crest Clinics",
+   "domain": "maplecrestclinics.ca",
+   "industry": "Healthcare",
+   "city": "Surrey"
+  },
+  "A07": {
+   "id": "A07",
+   "name": "Silverline Cold Storage",
+   "domain": "silverlinecold.com",
+   "industry": "Cold storage",
+   "city": "Delta"
+  },
+  "A08": {
+   "id": "A08",
+   "name": "Bluewater Aquatics Centre",
+   "domain": "bluewateraquatics.org",
+   "industry": "Recreation",
+   "city": "Burnaby"
+  },
+  "A09": {
+   "id": "A09",
+   "name": "Copperleaf Schools",
+   "domain": "copperleafschools.ca",
+   "industry": "Education",
+   "city": "Richmond"
+  },
+  "A10": {
+   "id": "A10",
+   "name": "Copperleaf Schools Foundation",
+   "domain": "copperleaffoundation.org",
+   "industry": "Non-profit",
+   "city": "Richmond"
+  },
+  "A11": {
+   "id": "A11",
+   "name": "Evergreen Plastics",
+   "domain": "evergreenplastics.com",
+   "industry": "Manufacturing",
+   "city": "Abbotsford"
+  },
+  "A12": {
+   "id": "A12",
+   "name": "Summit Ridge Properties",
+   "domain": "summitridgeprop.com",
+   "industry": "Property management",
+   "city": "Vancouver"
+  },
+  "A13": {
+   "id": "A13",
+   "name": "Pacific Rim Data Centers",
+   "domain": "prdc.net",
+   "industry": "Data centers",
+   "city": "Kamloops"
+  },
+  "A14": {
+   "id": "A14",
+   "name": "Kestrel Auto Group",
+   "domain": "kestrelauto.ca",
+   "industry": "Automotive dealers",
+   "city": "Langley"
+  },
+  "A15": {
+   "id": "A15",
+   "name": "Tidewater Brewing Co.",
+   "domain": "tidewaterbrewing.com",
+   "industry": "Beverages",
+   "city": "Nanaimo"
+  },
+  "A16": {
+   "id": "A16",
+   "name": "Oakbridge Senior Living",
+   "domain": "oakbridgeliving.ca",
+   "industry": "Senior care",
+   "city": "Coquitlam"
+  },
+  "A17": {
+   "id": "A17",
+   "name": "Lumen Retail Group",
+   "domain": "lumenretail.com",
+   "industry": "Retail",
+   "city": "Vancouver"
+  },
+  "A18": {
+   "id": "A18",
+   "name": "Fraser Valley Greenhouses",
+   "domain": "fvgreenhouses.ca",
+   "industry": "Agriculture",
+   "city": "Chilliwack"
+  },
+  "A19": {
+   "id": "A19",
+   "name": "Ironwood Steel Fabrication",
+   "domain": "ironwoodsteel.com",
+   "industry": "Manufacturing",
+   "city": "Prince George"
+  },
+  "A20": {
+   "id": "A20",
+   "name": "Westshore Logistics",
+   "domain": "westshorelog.com",
+   "industry": "Logistics",
+   "city": "Port Coquitlam"
+  }
+ },
+ "contacts": {
+  "C01": {
+   "id": "C01",
+   "account_id": "A01",
+   "name": "Dana Whitfield",
+   "email": "dana.whitfield@northwindfoods.com",
+   "title": "Facilities Director"
+  },
+  "C02": {
+   "id": "C02",
+   "account_id": "A01",
+   "name": "Raj Malhotra",
+   "email": "raj.malhotra@northwindfoods.com",
+   "title": "CFO"
+  },
+  "C03": {
+   "id": "C03",
+   "account_id": "A02",
+   "name": "Ellen Brooks",
+   "email": "ellen.brooks@northwindfreight.ca",
+   "title": "Fleet Manager"
+  },
+  "C04": {
+   "id": "C04",
+   "account_id": "A03",
+   "name": "Marco Bellini",
+   "email": "marco.bellini@harborpointhotels.com",
+   "title": "Chief Engineer"
+  },
+  "C05": {
+   "id": "C05",
+   "account_id": "A03",
+   "name": "Sophie Tran",
+   "email": "sophie.tran@harborpointhotels.com",
+   "title": "VP Operations"
+  },
+  "C06": {
+   "id": "C06",
+   "account_id": "A04",
+   "name": "Greg Olsen",
+   "email": "greg@hpmarina.ca",
+   "title": "General Manager"
+  },
+  "C07": {
+   "id": "C07",
+   "account_id": "A05",
+   "name": "Priya Nair",
+   "email": "priya.nair@graniteridge.build",
+   "title": "Sustainability Lead"
+  },
+  "C08": {
+   "id": "C08",
+   "account_id": "A06",
+   "name": "Tom Kaczmarek",
+   "email": "tom.k@maplecrestclinics.ca",
+   "title": "Operations Manager"
+  },
+  "C09": {
+   "id": "C09",
+   "account_id": "A07",
+   "name": "Alicia Moreno",
+   "email": "amoreno@silverlinecold.com",
+   "title": "Plant Manager"
+  },
+  "C10": {
+   "id": "C10",
+   "account_id": "A07",
+   "name": "Ben Carter",
+   "email": "bcarter@silverlinecold.com",
+   "title": "Controller"
+  },
+  "C11": {
+   "id": "C11",
+   "account_id": "A08",
+   "name": "Hannah Lee",
+   "email": "hannah.lee@bluewateraquatics.org",
+   "title": "Facility Supervisor"
+  },
+  "C12": {
+   "id": "C12",
+   "account_id": "A09",
+   "name": "Victor Osei",
+   "email": "vosei@copperleafschools.ca",
+   "title": "Director of Facilities"
+  },
+  "C13": {
+   "id": "C13",
+   "account_id": "A10",
+   "name": "Linda Park",
+   "email": "lpark@copperleaffoundation.org",
+   "title": "Executive Director"
+  },
+  "C14": {
+   "id": "C14",
+   "account_id": "A11",
+   "name": "Jorge Alvarez",
+   "email": "jorge.alvarez@evergreenplastics.com",
+   "title": "Plant Engineer"
+  },
+  "C15": {
+   "id": "C15",
+   "account_id": "A12",
+   "name": "Natalie Fox",
+   "email": "nfox@summitridgeprop.com",
+   "title": "Asset Manager"
+  },
+  "C16": {
+   "id": "C16",
+   "account_id": "A12",
+   "name": "Owen Price",
+   "email": "oprice@summitridgeprop.com",
+   "title": "Property Manager"
+  },
+  "C17": {
+   "id": "C17",
+   "account_id": "A13",
+   "name": "Kenji Watanabe",
+   "email": "kenji@prdc.net",
+   "title": "Head of Infrastructure"
+  },
+  "C18": {
+   "id": "C18",
+   "account_id": "A14",
+   "name": "Rachel Dubois",
+   "email": "rachel.dubois@kestrelauto.ca",
+   "title": "Group Operations Director"
+  },
+  "C19": {
+   "id": "C19",
+   "account_id": "A15",
+   "name": "Sam Holloway",
+   "email": "sam@tidewaterbrewing.com",
+   "title": "Co-founder"
+  },
+  "C20": {
+   "id": "C20",
+   "account_id": "A16",
+   "name": "Grace Mbeki",
+   "email": "gmbeki@oakbridgeliving.ca",
+   "title": "Facilities Manager"
+  },
+  "C21": {
+   "id": "C21",
+   "account_id": "A17",
+   "name": "Chris Novak",
+   "email": "chris.novak@lumenretail.com",
+   "title": "Energy Manager"
+  },
+  "C22": {
+   "id": "C22",
+   "account_id": "A02",
+   "name": "Paul Henderson",
+   "email": "paul.henderson@northwindfreight.ca",
+   "title": "Operations Manager"
+  },
+  "C23": {
+   "id": "C23",
+   "account_id": "A18",
+   "name": "Mei Chen",
+   "email": "mei@fvgreenhouses.ca",
+   "title": "Owner"
+  },
+  "C24": {
+   "id": "C24",
+   "account_id": "A19",
+   "name": "Aaron Fitzgerald",
+   "email": "afitz@ironwoodsteel.com",
+   "title": "Maintenance Lead"
+  },
+  "C25": {
+   "id": "C25",
+   "account_id": "A20",
+   "name": "Laura Singh",
+   "email": "lsingh@westshorelog.com",
+   "title": "COO"
+  }
+ },
+ "opportunities": {
+  "O01": {
+   "id": "O01",
+   "account_id": "A01",
+   "name": "Northwind Foods - Energy Monitoring",
+   "product": "Energy Monitoring",
+   "stage": "Proposal",
+   "amount": 48000,
+   "close_date": "2027-03-31"
+  },
+  "O02": {
+   "id": "O02",
+   "account_id": "A01",
+   "name": "Northwind Foods - Solar PPA Calgary DC",
+   "product": "Solar PPA",
+   "stage": "Discovery",
+   "amount": 220000,
+   "close_date": "2027-09-30"
+  },
+  "O03": {
+   "id": "O03",
+   "account_id": "A02",
+   "name": "Northwind Freight - EV Charging Depot",
+   "product": "EV Charging",
+   "stage": "Qualification",
+   "amount": 135000,
+   "close_date": "2027-06-30"
+  },
+  "O04": {
+   "id": "O04",
+   "account_id": "A03",
+   "name": "Harbor Point Hotels - Energy Audit",
+   "product": "Energy Audit",
+   "stage": "Negotiation",
+   "amount": 18000,
+   "close_date": "2027-01-31"
+  },
+  "O05": {
+   "id": "O05",
+   "account_id": "A03",
+   "name": "Harbor Point Hotels - EV Charging Guests",
+   "product": "EV Charging",
+   "stage": "Discovery",
+   "amount": 60000,
+   "close_date": "2027-05-31"
+  },
+  "O06": {
+   "id": "O06",
+   "account_id": "A04",
+   "name": "Harbor Point Marina - Energy Monitoring",
+   "product": "Energy Monitoring",
+   "stage": "Qualification",
+   "amount": 12000,
+   "close_date": "2027-04-30"
+  },
+  "O07": {
+   "id": "O07",
+   "account_id": "A05",
+   "name": "Granite Ridge - Solar PPA Yard",
+   "product": "Solar PPA",
+   "stage": "Proposal",
+   "amount": 95000,
+   "close_date": "2027-04-30"
+  },
+  "O08": {
+   "id": "O08",
+   "account_id": "A06",
+   "name": "Maple Crest - Energy Monitoring 6 sites",
+   "product": "Energy Monitoring",
+   "stage": "Negotiation",
+   "amount": 36000,
+   "close_date": "2027-02-28"
+  },
+  "O09": {
+   "id": "O09",
+   "account_id": "A07",
+   "name": "Silverline - Demand Response",
+   "product": "Demand Response",
+   "stage": "Proposal",
+   "amount": 70000,
+   "close_date": "2027-03-31"
+  },
+  "O10": {
+   "id": "O10",
+   "account_id": "A07",
+   "name": "Silverline - Energy Monitoring",
+   "product": "Energy Monitoring",
+   "stage": "Closed Won",
+   "amount": 30000,
+   "close_date": "2026-10-15"
+  },
+  "O11": {
+   "id": "O11",
+   "account_id": "A08",
+   "name": "Bluewater - Energy Audit",
+   "product": "Energy Audit",
+   "stage": "Qualification",
+   "amount": 9000,
+   "close_date": "2027-02-28"
+  },
+  "O12": {
+   "id": "O12",
+   "account_id": "A09",
+   "name": "Copperleaf Schools - Solar PPA 4 campuses",
+   "product": "Solar PPA",
+   "stage": "Discovery",
+   "amount": 310000,
+   "close_date": "2027-12-31"
+  },
+  "O13": {
+   "id": "O13",
+   "account_id": "A09",
+   "name": "Copperleaf Schools - EV Charging Buses",
+   "product": "EV Charging",
+   "stage": "Qualification",
+   "amount": 140000,
+   "close_date": "2027-08-31"
+  },
+  "O14": {
+   "id": "O14",
+   "account_id": "A11",
+   "name": "Evergreen Plastics - Demand Response",
+   "product": "Demand Response",
+   "stage": "Negotiation",
+   "amount": 85000,
+   "close_date": "2027-01-31"
+  },
+  "O15": {
+   "id": "O15",
+   "account_id": "A12",
+   "name": "Summit Ridge - Energy Monitoring Portfolio",
+   "product": "Energy Monitoring",
+   "stage": "Proposal",
+   "amount": 54000,
+   "close_date": "2027-03-31"
+  },
+  "O16": {
+   "id": "O16",
+   "account_id": "A12",
+   "name": "Summit Ridge - EV Charging Residential",
+   "product": "EV Charging",
+   "stage": "Discovery",
+   "amount": 120000,
+   "close_date": "2027-10-31"
+  },
+  "O17": {
+   "id": "O17",
+   "account_id": "A13",
+   "name": "PRDC - Demand Response",
+   "product": "Demand Response",
+   "stage": "Qualification",
+   "amount": 250000,
+   "close_date": "2027-06-30"
+  },
+  "O18": {
+   "id": "O18",
+   "account_id": "A14",
+   "name": "Kestrel Auto - EV Charging Dealerships",
+   "product": "EV Charging",
+   "stage": "Proposal",
+   "amount": 160000,
+   "close_date": "2027-04-30"
+  },
+  "O19": {
+   "id": "O19",
+   "account_id": "A15",
+   "name": "Tidewater - Energy Audit",
+   "product": "Energy Audit",
+   "stage": "Closed Lost",
+   "amount": 7000,
+   "close_date": "2026-09-30"
+  },
+  "O20": {
+   "id": "O20",
+   "account_id": "A16",
+   "name": "Oakbridge - Energy Monitoring",
+   "product": "Energy Monitoring",
+   "stage": "Discovery",
+   "amount": 22000,
+   "close_date": "2027-05-31"
+  },
+  "O21": {
+   "id": "O21",
+   "account_id": "A17",
+   "name": "Lumen Retail - Energy Monitoring 40 stores",
+   "product": "Energy Monitoring",
+   "stage": "Negotiation",
+   "amount": 180000,
+   "close_date": "2027-02-28"
+  },
+  "O22": {
+   "id": "O22",
+   "account_id": "A17",
+   "name": "Lumen Retail - Demand Response",
+   "product": "Demand Response",
+   "stage": "Discovery",
+   "amount": 90000,
+   "close_date": "2027-09-30"
+  },
+  "O23": {
+   "id": "O23",
+   "account_id": "A18",
+   "name": "Fraser Valley Greenhouses - Solar PPA",
+   "product": "Solar PPA",
+   "stage": "Qualification",
+   "amount": 130000,
+   "close_date": "2027-07-31"
+  },
+  "O24": {
+   "id": "O24",
+   "account_id": "A20",
+   "name": "Westshore - EV Charging Yard",
+   "product": "EV Charging",
+   "stage": "Discovery",
+   "amount": 110000,
+   "close_date": "2027-08-31"
+  }
+ }
+}

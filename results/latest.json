@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-17",
+  "notes": 60,
+  "baseline": {
+    "model": "rules only (domain + name + keyword)",
+    "link_accuracy": 0.717,
+    "link_by_kind": {
+      "clear": "16/16",
+      "internal": "6/6",
+      "lookalike": "0/6",
+      "moved_contact": "3/3",
+      "new_opportunity": "6/6",
+      "personal_email": "0/6",
+      "two_open_opps": "12/12",
+      "unknown_account": "0/5"
+    }
+  },
+  "models": [
+    {
+      "model": "gpt-4.1-mini",
+      "link_accuracy": 0.983,
+      "link_by_kind": {
+        "clear": "16/16",
+        "internal": "6/6",
+        "lookalike": "6/6",
+        "moved_contact": "3/3",
+        "new_opportunity": "6/6",
+        "personal_email": "5/6",
+        "two_open_opps": "12/12",
+        "unknown_account": "5/5"
+      },
+      "field_accuracy": {
+        "next_step_date": 1.0,
+        "model_date": 1.0,
+        "stage": 0.929,
+        "amount": 1.0
+      },
+      "fully_correct": 0.933,
+      "auto_rate": 0.433,
+      "auto_precision": 0.923,
+      "errors_caught_by_review": "2/4",
+      "skipped_internal": 6,
+      "validation_flags": 5,
+      "threshold_sweep": [
+        {
+          "threshold": 0.5,
+          "auto_rate": 0.433,
+          "auto_precision": 0.923
+        },
+        {
+          "threshold": 0.6,
+          "auto_rate": 0.433,
+          "auto_precision": 0.923
+        },
+        {
+          "threshold": 0.7,
+          "auto_rate": 0.433,
+          "auto_precision": 0.923
+        },
+        {
+          "threshold": 0.8,
+          "auto_rate": 0.433,
+          "auto_precision": 0.923
+        },
+        {
+          "threshold": 0.9,
+          "auto_rate": 0.433,
+          "auto_precision": 0.923
+        },
+        {
+          "threshold": 0.95,
+          "auto_rate": 0.433,
+          "auto_precision": 0.923
+        }
+      ],
+      "confidence_min": 0.9,
+      "confidence_mean_when_wrong": 0.962,
+      "moved_contact_detected": "3/3",
+      "contact_changes_proposed_elsewhere": 0,
+      "cost_per_note_usd": 0.000739,
+      "latency_p50_s": 3.42
+    },
+    {
+      "model": "gpt-4.1",
+      "link_accuracy": 1.0,
+      "link_by_kind": {
+        "clear": "16/16",
+        "internal": "6/6",
+        "lookalike": "6/6",
+        "moved_contact": "3/3",
+        "new_opportunity": "6/6",
+        "personal_email": "6/6",
+        "two_open_opps": "12/12",
+        "unknown_account": "5/5"
+      },
+      "field_accuracy": {
+        "next_step_date": 1.0,
+        "model_date": 1.0,
+        "stage": 0.881,
+        "amount": 1.0
+      },
+      "fully_correct": 0.917,
+      "auto_rate": 0.417,
+      "auto_precision": 1.0,
+      "errors_caught_by_review": "5/5",
+      "skipped_internal": 6,
+      "validation_flags": 5,
+      "threshold_sweep": [
+        {
+          "threshold": 0.5,
+          "auto_rate": 0.417,
+          "auto_precision": 1.0
+        },
+        {
+          "threshold": 0.6,
+          "auto_rate": 0.417,
+          "auto_precision": 1.0
+        },
+        {
+          "threshold": 0.7,
+          "auto_rate": 0.417,
+          "auto_precision": 1.0
+        },
+        {
+          "threshold": 0.8,
+          "auto_rate": 0.417,
+          "auto_precision": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "auto_rate": 0.417,
+          "auto_precision": 1.0
+        },
+        {
+          "threshold": 0.95,
+          "auto_rate": 0.417,
+          "auto_precision": 1.0
+        }
+      ],
+      "confidence_min": 0.95,
+      "confidence_mean_when_wrong": 0.99,
+      "moved_contact_detected": "3/3",
+      "contact_changes_proposed_elsewhere": 0,
+      "cost_per_note_usd": 0.00377,
+      "latency_p50_s": 2.08
+    }
+  ]
+}
